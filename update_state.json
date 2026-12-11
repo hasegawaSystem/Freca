@@ -225,7 +225,7 @@
     "第５弾/6_ｼｬｹ/神遺墓 ヴェルトシュメルツ.png": "f7540917515dbca69d83b1d1140653c39c29dc287219db9b03f0591d0fe7e3eb",
     "第５弾/6_ｼｬｹ/紫至街 エルデンシュテルネ.png": "bc5dba2530d5c613f585dbbda929f99ac72fe87bcc7d3dd38fb4c862c2d5e172",
     "第５弾/6_ｼｬｹ/銅機幹 シュヴングラート.png": "2128e63c07d113e1a812816a0428c7d59d01aa1e5a38d5ccbd19da906213e1f3",
-    "第５弾/7_例のアレ/シルクネス・ドラゴン.png": "90721587ecad1a4422d17c9f9ff7500fa35222ef5fd3faeeeaac1331d8071d8e",
+    "第５弾/7_例のアレ/シルクネス・ドラゴン.png": "75ed5bbae8500b3cc95eebafa436198ef07e874a3aaf158f57df23ad2a99ba68",
     "第５弾/7_例のアレ/バイノーラル・サックス.png": "b061f30486365c02cb9bdc92de0f981d376db90f5111c4dfce908f5052c6504e",
     "第５弾/7_例のアレ/夏の魔物 アライアンス.png": "88c7fe12a207db161a2041dd4fa41163e035818656455e18a0bb22f0f4cdaf29",
     "第５弾/7_例のアレ/巨乳兵 パイジニア.png": "9d41452c0bc6ae0ff1801010bcb803b99ace472c4a3cef728f1f98653caacbda",
@@ -253,7 +253,8 @@
   },
   "staged": {
     "3_アルメリア中尉.png": "3ef7a18b8eb1c9160ba7987565dc5941d21e90705b953e4e1bfc6d7d083242d4",
-    "4_無幻の奔走 サファイアン.png": "49443be663daaaadb0a35dd9a00e3ddb509f5eb07d409cdc2385930eabe5ebf3"
+    "4_無幻の奔走 サファイアン.png": "49443be663daaaadb0a35dd9a00e3ddb509f5eb07d409cdc2385930eabe5ebf3",
+    "シルクネス・ドラゴン.png": "75ed5bbae8500b3cc95eebafa436198ef07e874a3aaf158f57df23ad2a99ba68"
   },
   "news": "23:57 2026/12/11\n一部のカードの効果を調整しました。",
   "history": [
@@ -274,6 +275,13 @@
           "label": "効果調整",
           "file": "4_無幻の奔走 サファイアン.png",
           "digest": "49443be663daaaadb0a35dd9a00e3ddb509f5eb07d409cdc2385930eabe5ebf3"
+        },
+        {
+          "name": "シルクネス・ドラゴン",
+          "url": "update_history/75ed5bbae8500b3cc95eebafa436198ef07e874a3aaf158f57df23ad2a99ba68.png?v=75ed5bbae8500b3c",
+          "label": "効果調整",
+          "file": "シルクネス・ドラゴン.png",
+          "digest": "75ed5bbae8500b3cc95eebafa436198ef07e874a3aaf158f57df23ad2a99ba68"
         }
       ]
     },
