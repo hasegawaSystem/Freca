@@ -87,7 +87,7 @@
     "第２弾/7_水闇/5_朧龍 ガ・リュ・メンヘ・ザーク.png": "df22042f783e7973a6eb002210cb42de858919cd53467ec432e962985b81acf4",
     "第２弾/8_緑光/1_支援兵 アルメア.png": "9a2b08fb17c87c259dde67dc24457b88b435fb51b99cb92aa7ca0562a17dba32",
     "第２弾/8_緑光/2_月花のミステリーパワー.png": "25691435a1f59f2e55a69ec12ad2c589a065a81fad97607808ad560921e198ca",
-    "第２弾/8_緑光/3_アルメリア中尉.png": "a472dee8cfba06d5c2f33eb26a0942206ba132f5fc3bff32b19eebefe9e8e783",
+    "第２弾/8_緑光/3_アルメリア中尉.png": "3ef7a18b8eb1c9160ba7987565dc5941d21e90705b953e4e1bfc6d7d083242d4",
     "第２弾/8_緑光/4_大隊長 アルストロメリア.png": "708d237af29fa59a3815e0ae2f205673350276bb6e8d66aa3428f4d6abcbb4cb",
     "第２弾/8_緑光/5_強兵 ハナミズキ.png": "d6cd291ffe360b68d9149cd9b825e0114ffe8271d8beb0813b287df62bdefbf2",
     "第２弾/9_緑闇/1_呪花 ベイズ.png": "821f273796673f58420c0d21ceb27c588a25e12d175174ba585d6f6aa60607f7",
@@ -252,7 +252,7 @@
     "第５弾/10_火光闇/礦のデーモン カンテラ.png": "8914f84dffbb58fef30f8e24c661f9254800ec0833efac00961060aa8c01e6ef"
   },
   "staged": {
-    "3_アルメリア中尉.png": "a472dee8cfba06d5c2f33eb26a0942206ba132f5fc3bff32b19eebefe9e8e783",
+    "3_アルメリア中尉.png": "3ef7a18b8eb1c9160ba7987565dc5941d21e90705b953e4e1bfc6d7d083242d4",
     "4_無幻の奔走 サファイアン.png": "49443be663daaaadb0a35dd9a00e3ddb509f5eb07d409cdc2385930eabe5ebf3"
   },
   "news": "23:57 2026/12/11\n一部のカードの効果を調整しました。",
@@ -263,10 +263,10 @@
       "cards": [
         {
           "name": "3_アルメリア中尉",
-          "url": "update_history/a472dee8cfba06d5c2f33eb26a0942206ba132f5fc3bff32b19eebefe9e8e783.png?v=a472dee8cfba06d5",
+          "url": "update_history/3ef7a18b8eb1c9160ba7987565dc5941d21e90705b953e4e1bfc6d7d083242d4.png?v=3ef7a18b8eb1c916",
           "label": "効果調整",
           "file": "3_アルメリア中尉.png",
-          "digest": "a472dee8cfba06d5c2f33eb26a0942206ba132f5fc3bff32b19eebefe9e8e783"
+          "digest": "3ef7a18b8eb1c9160ba7987565dc5941d21e90705b953e4e1bfc6d7d083242d4"
         },
         {
           "name": "4_無幻の奔走 サファイアン",

@@ -27,7 +27,7 @@ def write_atomic(path, text):
     tmp.write_text(text, encoding='utf-8')
     os.replace(tmp,path)
 
-def build():
+def build(fix=False):
     template=(root/'index.template.html').read_text(encoding='utf-8')
     if template.count('/*DATA*/') != 1: raise ValueError('HTMLひな形が対応版ではありません。')
     news=(root/'更新情報.txt').read_text(encoding='utf-8-sig').strip()
@@ -59,6 +59,24 @@ def build():
     for name, paths in targets.items():
         if len(paths)>1:
             raise ValueError('通常フォルダに同名画像が複数あります: '+str(paths))
+    if fix:
+        if not old or not history:
+            raise ValueError('修正できる更新履歴がありません。')
+        latest = history[0]
+        latest_names = {item['file'].casefold() for item in latest['cards']}
+        # 最新履歴に載っているカードの画像修正だけを許可する。
+        if set(current) != set(prev):
+            raise ValueError('カードの追加・削除・移動があります。通常更新を使用してください。')
+        affected = {namekey(k) for k,d in current.items() if prev.get(k)!=d} | set(incoming)
+        if affected - latest_names:
+            raise ValueError('最新履歴にないカードの変更があります: '+', '.join(sorted(affected-latest_names)))
+        # 同時に通常フォルダと更新フォルダを別々に修正した場合は停止。
+        for k,d in manual.items():
+            target=targets[namekey(k)][0]
+            if current[target] != prev[target] and current[target] != d:
+                raise ValueError('通常フォルダと更新フォルダの修正画像が異なります: '+k)
+        if news_changed:
+            raise ValueError('修正モードでは更新情報.txtを前回と同じ内容にしてください。')
     # 新しく投入された更新画像だけを適用。前回の残りで巻き戻さない。
     for k,d in manual.items():
         dst=cards_dir/targets[namekey(k)][0]
@@ -77,7 +95,22 @@ def build():
         target=targets[namekey(k)][0]
         # 初回は過去の存在有無を判断できないため既存扱い。
         entries[target]=(cards_dir/target,d,'効果調整' if namekey(k) in prior_names else '新規追加')
-    if not old or changed or manual or news_changed:
+    if fix:
+        event = history[0]
+        for item in event['cards']:
+            name = item['file'].casefold()
+            if name not in affected:
+                continue
+            target = targets[name][0]
+            d = current[target]
+            dst = archive/(d+'.png')
+            if not dst.exists(): shutil.copyfile(cards_dir/target,dst)
+            item.update(url=url(dst,d),digest=d)
+        if affected:
+            for k in staged: (updates/k).unlink()
+            for item in event['cards']:
+                shutil.copyfile(archive/(item['digest']+'.png'),updates/item['file'])
+    elif not old or changed or manual or news_changed:
         now=datetime.now().astimezone()
         event={'date':now.strftime('%Y/%m/%d %H:%M'),'news':news,'cards':[]}
         # 履歴は内容ハッシュで保存。同じ画像は再利用する。
@@ -99,8 +132,51 @@ def build():
     write_atomic(root/'index.html',template.replace('/*DATA*/',payload))
     write_atomic(state_path,json.dumps({'cards':current,'staged':scan(updates),'news':news,'history':history},ensure_ascii=False,indent=2))
     print(f'{len(current)} 枚のカード / 更新履歴 {len(history)} 件。今回の更新カード {len(entries)} 枚。')
-    if not old: print('初回の基準を保存しました。次回から画像変更を自動検出します。')
+    if fix: print('修正モード：最新履歴を差し替えました。履歴件数・日時・ラベルは維持します。')
+    elif not old: print('初回の基準を保存しました。次回から画像変更を自動検出します。')
     elif not (changed or manual or news_changed): print('変更なし：更新フォルダと履歴はそのままです。')
 
-if __name__=='__main__':
-    build()
+def choose_mode():
+    print('=== フレカ カード一覧更新 ===')
+    print('1: 通常更新（新しい更新履歴を追加）')
+    print('2: 修正モード（最新の更新履歴を上書き）')
+    print('0: キャンセル')
+    while True:
+        choice = input('番号を入力してください [1/2/0]: ').strip()
+        if choice in ('1', '2', '0'):
+            return choice
+        print('1、2、0 のいずれかを入力してください。')
+
+
+def main():
+    import argparse, sys
+    parser = argparse.ArgumentParser(description='フレカ カード一覧更新')
+    modes = parser.add_mutually_exclusive_group()
+    modes.add_argument('--fix', action='store_true', help='最新の更新履歴を修正')
+    modes.add_argument('--normal', action='store_true', help='通常更新')
+    args = parser.parse_args()
+    interactive = not (args.fix or args.normal)
+    try:
+        mode = choose_mode() if interactive else ('2' if args.fix else '1')
+        if mode == '0':
+            print('キャンセルしました。ファイルは変更していません。')
+            return 0
+        build(fix=(mode == '2'))
+        print('処理が完了しました。')
+        return 0
+    except (EOFError, KeyboardInterrupt):
+        print('処理を中断しました。')
+        return 1
+    except Exception as exc:
+        print(f'エラー: {exc}')
+        return 1
+    finally:
+        if interactive:
+            try:
+                input('Enter キーで終了します。')
+            except (EOFError, KeyboardInterrupt):
+                pass
+
+
+if __name__ == '__main__':
+    raise SystemExit(main())
