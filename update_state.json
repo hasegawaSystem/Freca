@@ -59,7 +59,7 @@
     "第２弾/2_火緑/2_想像と創造のゴートホーン.png": "22cf115fa2a00e5a54690031ebabda0d848b63112094961e64d3689a27720da6",
     "第２弾/2_火緑/3_飲酒竜 ハイボール・ドレイク.png": "64089fae600a0a11eee317f42b9d58545b7bfe51cdbfb8e7b4400c8f4a726882",
     "第２弾/2_火緑/4_煙草竜 メンソール・ドレイク.png": "34f965656d79ef1808775f2e3d48fa3ea1aa2531ff1f2d2c894e643369b3bc80",
-    "第２弾/2_火緑/5_遥かなるリュウセイ DOR.png": "c30b429cfcfbbbe1e356c79dcfdaed42b2ea18ce03d9fa8bda5f35869569c84d",
+    "第２弾/2_火緑/5_遥かなるリュウセイ DOR.png": "f8cf2ec94acdfc245a79b8fe4d943bab27a444ce057f782215c7047435802196",
     "第２弾/3_火光/1_新星 ハーレン.png": "d39f5de2b3445cc90ee84ab893a1e59ad8250590a3ac4f010c912208648e4b7c",
     "第２弾/3_火光/2_新星 ヘーゼル.png": "5c40f270ee21b070dbeca8ac853d29fddcf74a0bf933c4531701275e8e1f9616",
     "第２弾/3_火光/3_アリゾナ・レッドマウス.png": "65f320c087d48f7076a5aab348a6141564699add52c6dd1d8a5b32cd01675914",
@@ -177,8 +177,8 @@
     "第４弾/6_火緑闇/1_ゴートホーン・ザ・イリギス.png": "7e085a3cb273fa08303f130aa80b4dcc079a818c2356280e73c81de89dced18a",
     "第４弾/6_火緑闇/2_深緑影跡 ヴァリリアン.png": "6d1d67cfd64644184570d1b57954572ed74d6f78ecfff6c56700434c9ba8ebde",
     "第４弾/6_火緑闇/3_黒耀と滅壊と再誕の儀式.png": "b26fc890ed559e0536cf78ab6eb336e82827aa114a2cb7cc15bc236f890406f3",
-    "第４弾/6_火緑闇/4_鈍色のリュウセイ XMR.png": "b228a250e01048b5cc65a5546ebb318c63d156cd207fadd0cc9f1d1faba12325",
-    "第４弾/6_火緑闇/5_耀龍 ヴェヴェララ.png": "f86eea389e63e17d208796edf9e01912c785431b7605fc8da5cfb1c2d29a90f2",
+    "第４弾/6_火緑闇/4_鈍色のリュウセイ XMR.png": "78211f7ecc4e58966e3b9a34e60b37d1180ab83a4121439b2d864ffb165cb5c1",
+    "第４弾/6_火緑闇/5_耀龍 ヴェヴェララ.png": "96f80a8b24886d7b0a4761a580bfcaf1b6d7a7b8c8b70027cfb3d0d73472d244",
     "第４弾/7_水緑光/1_虹の閃き トリリオン.png": "835ae837b52f4bdacb94bca68342ca3c3f24d0d8ee067991dccc3a36ff6a3f2a",
     "第４弾/7_水緑光/2_虹の変革 エイル・ティフォン.png": "1f2893f4abb2c93254b0994493c244962470731c699e2159f1445535e4e49157",
     "第４弾/7_水緑光/3_虹の巨神兵 ホライズン.png": "42378bf571994357eeb8bfb0e0af382f1025e20857d2188880f1ae4a2eca7f27",
@@ -188,8 +188,8 @@
     "第４弾/8_水光闇/2_類審院 ダフネス・カシス.png": "da0646a6fc7307c099e41bda707da1a1d941760e8497c7b2f2877765267f6c6d",
     "第４弾/9_緑光闇/1_特殊兵 ヘルデリー.png": "964fbfdd8000681ad87dbe5813d4b9d51be21b766f2e402a9841a61776b0e1a1",
     "第４弾/9_緑光闇/2_特攻兵 カルメナエ.png": "787133e0929b82321de00259f8884ef0578cd724f27feeaf2d00b85a0d23da84",
-    "第４弾/9_緑光闇/3_特技兵 アズレウス.png": "678f3166a0e48d03e2df65cc1d175eccca8e2628359c48039ec7c83155e00ae8",
-    "第４弾/9_緑光闇/4_大隊長 カクタス.png": "0ed337e5dd75cee5fa28077400297f799f2e4bf32f8a86e17d84cf4881c51bb4",
+    "第４弾/9_緑光闇/3_特技兵 アズレウス.png": "e9f220b53b3f25fcf83d954e252410a3a4e74dc6a3b5bdbfd3a13b079d186d52",
+    "第４弾/9_緑光闇/4_大隊長 カクタス.png": "c3bbbc4950f736c4b4330435c95ab6016f375dfce14228e266c04473a2f2d65a",
     "第４弾/10_無/1_トリリオン・ハート.png": "61c875781d26ab224bcd8543172fc45c976a32cdd3d1248964f057ccd057114d",
     "第４弾/10_無/2_無色設計図.png": "8673364e9d195b25780ccb6696af0a5252e405f5035473178e7ae86ba8145bc3",
     "第４弾/10_無/3_トリリオン・クリスタル.png": "92e9932a66bb73cbde00713b0a4fc3ffa85de6df3ac81fdd891445852c2d05d5",
@@ -209,7 +209,7 @@
     "第５弾/2_水/水智刃 シメククリ・ククリ.png": "9ec0fd6038657fcd373af856ecd84decb1536d64a27e223a7b5c789287ecdca9",
     "第５弾/2_水/深淵 エイル・ゼノバース.png": "6e7ab4fcc0b33b8e5ba2bfaf380b96b078373537e28072a297cf5d48c5cca933",
     "第５弾/3_緑/ガーネット・どりゅどりゅ.png": "2c22812cf07ed5ee23848d88a1797d671ba69647d04842d8aed3f51a24ebae85",
-    "第５弾/3_緑/巨神兵 カナザリア.png": "73fcdc8868f34ac57e39d09b461d2e567da5597d0d9704b0437a8fe64fe781b1",
+    "第５弾/3_緑/巨神兵 カナザリア.png": "d87d43eeceb419f702bd24990946c9326bde5e5b8fcf6e8f1e745487e4af4cda",
     "第５弾/3_緑/来訪者 アイオライト.png": "159938421500e1bf12ad1293f493e075dfaa92e02577e495c810d1cf9f42e1c4",
     "第５弾/3_緑/緑蛮斧 パンプ・アックス.png": "94c5cc982dca21a3314ee523e237b98fd46f4d321166fc5dab70584b1a97cb52",
     "第５弾/4_光/エンデミ・パーディクトハー.png": "3ae074fc1ce41a2894fc79195fdf2fc0738b9928db9f056e9a4d8dda08699035",
@@ -218,7 +218,7 @@
     "第５弾/4_光/泥濘なるアカツキ.png": "348c2a1d1f0536e6ed85cd04f7ec5abaec61a5b9470ab6dd1956b1170167bcd2",
     "第５弾/5_闇/ガーネット・アライル.png": "c3a83facd663305dff998c2d1494314db529095c171b1a5d659706083988af39",
     "第５弾/5_闇/胡のデーモン アンサング.png": "282e51f5d5c94ff75c3816f331fc433fa934d38110ae2489a9edfe0b9472e9c7",
-    "第５弾/5_闇/虚のデーモン ハザク.png": "38be03abcfd756461a8076fec372e27cfcc4efa737fd7acd591d03b66c05d98a",
+    "第５弾/5_闇/虚のデーモン ハザク.png": "12a8003b878078c816f95c6ae173cac31c33a75758a80fd9eb7fb0e4393043cb",
     "第５弾/5_闇/闇穫鎌 ハーヴァスト・サイス.png": "b0e96cb19cf61621dfe7aa84c51041f10bb41b44905ed95edbb3825f71edd341",
     "第５弾/6_ｼｬｹ/旧世寰 アイオライト.png": "bc1ccc843bcc9c6ae83f74281e734488734845b65288d929b68bfc6b13b1fd48",
     "第５弾/6_ｼｬｹ/獄魁城 ザッハトルテ.png": "234e5cb7ddf030dd2ec26331d395d1b44a33812675472feeb315902aa91bdf3d",
@@ -252,11 +252,71 @@
     "第５弾/10_火光闇/礦のデーモン カンテラ.png": "8914f84dffbb58fef30f8e24c661f9254800ec0833efac00961060aa8c01e6ef"
   },
   "staged": {
-    "3_黒耀と滅壊と再誕の儀式.png": "b26fc890ed559e0536cf78ab6eb336e82827aa114a2cb7cc15bc236f890406f3",
-    "5_深羅 デルス.png": "5706e7e349cedf3f7e28cd7991bd95bea7802542aebc56ef1bfea169f5847aaa"
+    "3_特技兵 アズレウス.png": "e9f220b53b3f25fcf83d954e252410a3a4e74dc6a3b5bdbfd3a13b079d186d52",
+    "4_大隊長 カクタス.png": "c3bbbc4950f736c4b4330435c95ab6016f375dfce14228e266c04473a2f2d65a",
+    "4_鈍色のリュウセイ XMR.png": "78211f7ecc4e58966e3b9a34e60b37d1180ab83a4121439b2d864ffb165cb5c1",
+    "5_耀龍 ヴェヴェララ.png": "96f80a8b24886d7b0a4761a580bfcaf1b6d7a7b8c8b70027cfb3d0d73472d244",
+    "5_遥かなるリュウセイ DOR.png": "f8cf2ec94acdfc245a79b8fe4d943bab27a444ce057f782215c7047435802196",
+    "巨神兵 カナザリア.png": "d87d43eeceb419f702bd24990946c9326bde5e5b8fcf6e8f1e745487e4af4cda",
+    "虚のデーモン ハザク.png": "12a8003b878078c816f95c6ae173cac31c33a75758a80fd9eb7fb0e4393043cb"
   },
-  "news": "23:57 2026/12/11\n一部のカードの効果を調整しました。",
+  "news": "一部のカードの効果を調整しました。",
   "history": [
+    {
+      "date": "2026/12/14 22:08",
+      "news": "一部のカードの効果を調整しました。",
+      "cards": [
+        {
+          "name": "5_遥かなるリュウセイ DOR",
+          "url": "update_history/f8cf2ec94acdfc245a79b8fe4d943bab27a444ce057f782215c7047435802196.png?v=f8cf2ec94acdfc24",
+          "label": "効果調整",
+          "file": "5_遥かなるリュウセイ DOR.png",
+          "digest": "f8cf2ec94acdfc245a79b8fe4d943bab27a444ce057f782215c7047435802196"
+        },
+        {
+          "name": "4_鈍色のリュウセイ XMR",
+          "url": "update_history/78211f7ecc4e58966e3b9a34e60b37d1180ab83a4121439b2d864ffb165cb5c1.png?v=78211f7ecc4e5896",
+          "label": "効果調整",
+          "file": "4_鈍色のリュウセイ XMR.png",
+          "digest": "78211f7ecc4e58966e3b9a34e60b37d1180ab83a4121439b2d864ffb165cb5c1"
+        },
+        {
+          "name": "5_耀龍 ヴェヴェララ",
+          "url": "update_history/96f80a8b24886d7b0a4761a580bfcaf1b6d7a7b8c8b70027cfb3d0d73472d244.png?v=96f80a8b24886d7b",
+          "label": "効果調整",
+          "file": "5_耀龍 ヴェヴェララ.png",
+          "digest": "96f80a8b24886d7b0a4761a580bfcaf1b6d7a7b8c8b70027cfb3d0d73472d244"
+        },
+        {
+          "name": "3_特技兵 アズレウス",
+          "url": "update_history/e9f220b53b3f25fcf83d954e252410a3a4e74dc6a3b5bdbfd3a13b079d186d52.png?v=e9f220b53b3f25fc",
+          "label": "効果調整",
+          "file": "3_特技兵 アズレウス.png",
+          "digest": "e9f220b53b3f25fcf83d954e252410a3a4e74dc6a3b5bdbfd3a13b079d186d52"
+        },
+        {
+          "name": "4_大隊長 カクタス",
+          "url": "update_history/c3bbbc4950f736c4b4330435c95ab6016f375dfce14228e266c04473a2f2d65a.png?v=c3bbbc4950f736c4",
+          "label": "効果調整",
+          "file": "4_大隊長 カクタス.png",
+          "digest": "c3bbbc4950f736c4b4330435c95ab6016f375dfce14228e266c04473a2f2d65a"
+        },
+        {
+          "name": "巨神兵 カナザリア",
+          "url": "update_history/d87d43eeceb419f702bd24990946c9326bde5e5b8fcf6e8f1e745487e4af4cda.png?v=d87d43eeceb419f7",
+          "label": "効果調整",
+          "file": "巨神兵 カナザリア.png",
+          "digest": "d87d43eeceb419f702bd24990946c9326bde5e5b8fcf6e8f1e745487e4af4cda"
+        },
+        {
+          "name": "虚のデーモン ハザク",
+          "url": "update_history/12a8003b878078c816f95c6ae173cac31c33a75758a80fd9eb7fb0e4393043cb.png?v=12a8003b878078c8",
+          "label": "効果調整",
+          "file": "虚のデーモン ハザク.png",
+          "digest": "12a8003b878078c816f95c6ae173cac31c33a75758a80fd9eb7fb0e4393043cb"
+        }
+      ]
+    },
     {
       "date": "2026/12/12 17:27",
       "news": "23:57 2026/12/11\n一部のカードの効果を調整しました。",
