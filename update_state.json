@@ -218,7 +218,7 @@
     "第５弾/4_光/泥濘なるアカツキ.png": "348c2a1d1f0536e6ed85cd04f7ec5abaec61a5b9470ab6dd1956b1170167bcd2",
     "第５弾/5_闇/ガーネット・アライル.png": "c3a83facd663305dff998c2d1494314db529095c171b1a5d659706083988af39",
     "第５弾/5_闇/胡のデーモン アンサング.png": "282e51f5d5c94ff75c3816f331fc433fa934d38110ae2489a9edfe0b9472e9c7",
-    "第５弾/5_闇/虚のデーモン ハザク.png": "12a8003b878078c816f95c6ae173cac31c33a75758a80fd9eb7fb0e4393043cb",
+    "第５弾/5_闇/虚のデーモン ハザク.png": "ac6db477a7eb4a4d0661f1019dea1c333b596417705f0d3685f38ba16ae44e37",
     "第５弾/5_闇/闇穫鎌 ハーヴァスト・サイス.png": "b0e96cb19cf61621dfe7aa84c51041f10bb41b44905ed95edbb3825f71edd341",
     "第５弾/6_ｼｬｹ/旧世寰 アイオライト.png": "bc1ccc843bcc9c6ae83f74281e734488734845b65288d929b68bfc6b13b1fd48",
     "第５弾/6_ｼｬｹ/獄魁城 ザッハトルテ.png": "234e5cb7ddf030dd2ec26331d395d1b44a33812675472feeb315902aa91bdf3d",
@@ -261,7 +261,7 @@
     "5_耀龍 ヴェヴェララ.png": "96f80a8b24886d7b0a4761a580bfcaf1b6d7a7b8c8b70027cfb3d0d73472d244",
     "5_遥かなるリュウセイ DOR.png": "f8cf2ec94acdfc245a79b8fe4d943bab27a444ce057f782215c7047435802196",
     "巨神兵 カナザリア.png": "d87d43eeceb419f702bd24990946c9326bde5e5b8fcf6e8f1e745487e4af4cda",
-    "虚のデーモン ハザク.png": "12a8003b878078c816f95c6ae173cac31c33a75758a80fd9eb7fb0e4393043cb"
+    "虚のデーモン ハザク.png": "ac6db477a7eb4a4d0661f1019dea1c333b596417705f0d3685f38ba16ae44e37"
   },
   "news": "一部のカードの効果を調整しました。",
   "history": [
@@ -313,10 +313,10 @@
         },
         {
           "name": "虚のデーモン ハザク",
-          "url": "update_history/12a8003b878078c816f95c6ae173cac31c33a75758a80fd9eb7fb0e4393043cb.png?v=12a8003b878078c8",
+          "url": "update_history/ac6db477a7eb4a4d0661f1019dea1c333b596417705f0d3685f38ba16ae44e37.png?v=ac6db477a7eb4a4d",
           "label": "効果調整",
           "file": "虚のデーモン ハザク.png",
-          "digest": "12a8003b878078c816f95c6ae173cac31c33a75758a80fd9eb7fb0e4393043cb"
+          "digest": "ac6db477a7eb4a4d0661f1019dea1c333b596417705f0d3685f38ba16ae44e37"
         },
         {
           "name": "3_無幻術・竜咬撃",
