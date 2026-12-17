@@ -76,7 +76,7 @@
     "第２弾/5_水緑/4_トゥワイス・チョイス.png": "78cbf4f4c0c5a18039bf9c33bfdeee011dd23ed958436186cb8bc1f63bdeb5ce",
     "第２弾/5_水緑/5_魔学者 エイル・フォンティーヌ.png": "6031f15471e87ba959a3c085ee41b9b5bcf4bd8dd4b0b486c831fd06e0eb3cee",
     "第２弾/6_水光/1_ショット・ドリンク.png": "eb2364f9aef8a84201a1faa86b1898d6a916d2329a06a72d8c309897aa59a456",
-    "第２弾/6_水光/2_艶月呪文 ルミライト.png": "dadf08858321c5d8a612a24e5e38b746ddb9e5ec66bbdda4fd1e040906c2f86c",
+    "第２弾/6_水光/2_艶月呪文 ルミライト.png": "d97162971a0d7cdf758f0dc322080e693ac82154be7f88559b393d39f0892080",
     "第２弾/6_水光/3_アドバイザー・サファイアブルー.png": "4888fe3e0f3474bd23cd3264b970c15ef14d9d0cb96c2f2df90f79ecf73390cb",
     "第２弾/6_水光/4_コンサルティング・サファイアン.png": "9289dcf5bb1cba77f9bdfba67fbfa9e09bcc083f380d1173aa63a51c9cd101d7",
     "第２弾/6_水光/5_月の窓口 サファイアブルー.png": "639e88a56138d42b33f7cecfbf76ef7a782ee5c031b2c343442419dfd22648fc",
@@ -93,7 +93,7 @@
     "第２弾/9_緑闇/1_呪花 ベイズ.png": "821f273796673f58420c0d21ceb27c588a25e12d175174ba585d6f6aa60607f7",
     "第２弾/9_緑闇/2_パラサイス・コクーン.png": "9ef2271395bccfa1bb60204ce2f717797fc95fa879c008af2dd6ca18fc189580",
     "第２弾/9_緑闇/3_デーモン・スモーク.png": "c58bc4504646461af2ad93aceb9b46f98e6cd544714429b588eddf83a24bd70a",
-    "第２弾/9_緑闇/4_ベイズリー・ザ・イリギス.png": "1956b8546789a2c93b203c88ca809a84632d001d82cca4d609bdb7f9f9c1a32e",
+    "第２弾/9_緑闇/4_ベイズリー・ザ・イリギス.png": "0f78d450cc3c1f708aad03645053873e92d52dd25921d3c1b2aec4a4d4ded7f1",
     "第２弾/9_緑闇/5_巨星 ベイズリー・イン・ザ・ダーク.png": "a96c2e5898b7fcffdee01f3b8b3d479071097b54c2c8a7039324a9e3851581df",
     "第２弾/10_光闇/1_新兵 アキラ.png": "88c0520e5b2bf4fcc7912864e3ae325ecc8c8bfe96f0f163e4bead423980e375",
     "第２弾/10_光闇/2_欺瞞を収めるウツワ.png": "f1c1b7ada97e31f236eda9d888c27e4fc4ffbc5cf984ee71098e9489c6fc2813",
@@ -175,7 +175,7 @@
     "第４弾/5_闇/4_迂のデーモン ヴェリエント.png": "48a3df72b321507f030f49bf71efd0b0653da72b396e6f4d2359318ecf7d2e98",
     "第４弾/5_闇/5_深羅 デルス.png": "5706e7e349cedf3f7e28cd7991bd95bea7802542aebc56ef1bfea169f5847aaa",
     "第４弾/6_火緑闇/1_ゴートホーン・ザ・イリギス.png": "7e085a3cb273fa08303f130aa80b4dcc079a818c2356280e73c81de89dced18a",
-    "第４弾/6_火緑闇/2_深緑影跡 ヴァリリアン.png": "6d1d67cfd64644184570d1b57954572ed74d6f78ecfff6c56700434c9ba8ebde",
+    "第４弾/6_火緑闇/2_深緑影跡 ヴァリリアン.png": "4714009750a2f66b473fb888bbaa75b3f4704f17a51fc90923ce8fb9051f62d1",
     "第４弾/6_火緑闇/3_黒耀と滅壊と再誕の儀式.png": "8ffea54b2b41bf5e77891aaa012640132b0497d61e10cdbc44bd69dffc979b1f",
     "第４弾/6_火緑闇/4_鈍色のリュウセイ XMR.png": "f29a37176809f361b3ca0a56092b96cfa0d1cee9d7fd6ce0b73e2ac87cfd9f0e",
     "第４弾/6_火緑闇/5_耀龍 ヴェヴェララ.png": "96f80a8b24886d7b0a4761a580bfcaf1b6d7a7b8c8b70027cfb3d0d73472d244",
@@ -252,22 +252,47 @@
     "第５弾/10_火光闇/礦のデーモン カンテラ.png": "8914f84dffbb58fef30f8e24c661f9254800ec0833efac00961060aa8c01e6ef"
   },
   "staged": {
-    "1_トリリオン・ハート.png": "4e323ae97801f7d0b563952811115bd49da58eabf307059bd770a0c07c7d43d0",
-    "3_無幻術・竜咬撃.png": "f16e0fcc4605a42523a5dbfc03c55440f775b1ac91c9460a116664e42b87af7b",
-    "3_無神兵 レプリカント.png": "c6e3a66c0f25fe2651bd5d26edb2e1dbe95fa6dcc245075c860d6d79190ad2a3",
-    "3_特技兵 アズレウス.png": "e9f220b53b3f25fcf83d954e252410a3a4e74dc6a3b5bdbfd3a13b079d186d52",
-    "3_黒耀と滅壊と再誕の儀式.png": "8ffea54b2b41bf5e77891aaa012640132b0497d61e10cdbc44bd69dffc979b1f",
-    "4_大隊長 カクタス.png": "c8137c76deaf4787b5ad1fe0c92f05f305dd6ac07bc239c560ce0da2be4e3efc",
-    "4_巨神兵 レプリカント.png": "8593332e29d997791b36682e69996d343b8876daadd50ab45245da79ff510f97",
-    "4_鈍色のリュウセイ XMR.png": "f29a37176809f361b3ca0a56092b96cfa0d1cee9d7fd6ce0b73e2ac87cfd9f0e",
-    "5_登録魔番号Zr ハッシュドメイン.png": "08b22deff0d73145b27fa0b412327ff52f5c6053d74c9512971deaa12413ebdf",
-    "5_耀龍 ヴェヴェララ.png": "96f80a8b24886d7b0a4761a580bfcaf1b6d7a7b8c8b70027cfb3d0d73472d244",
-    "5_遥かなるリュウセイ DOR.png": "077b5f81b427dffd95cafd24ad96ad9fe64576d93f4aad4ceb5be9202a926545",
-    "巨神兵 カナザリア.png": "d87d43eeceb419f702bd24990946c9326bde5e5b8fcf6e8f1e745487e4af4cda",
-    "虚のデーモン ハザク.png": "ac6db477a7eb4a4d0661f1019dea1c333b596417705f0d3685f38ba16ae44e37"
+    "2_深緑影跡 ヴァリリアン.png": "4714009750a2f66b473fb888bbaa75b3f4704f17a51fc90923ce8fb9051f62d1",
+    "2_艶月呪文 ルミライト.png": "d97162971a0d7cdf758f0dc322080e693ac82154be7f88559b393d39f0892080",
+    "4_ベイズリー・ザ・イリギス.png": "0f78d450cc3c1f708aad03645053873e92d52dd25921d3c1b2aec4a4d4ded7f1",
+    "4_大隊長 カクタス.png": "c8137c76deaf4787b5ad1fe0c92f05f305dd6ac07bc239c560ce0da2be4e3efc"
   },
   "news": "一部のカードの効果を調整しました。",
   "history": [
+    {
+      "date": "2026/12/18 00:26",
+      "news": "一部のカードの効果を調整しました。",
+      "cards": [
+        {
+          "name": "2_艶月呪文 ルミライト",
+          "url": "update_history/d97162971a0d7cdf758f0dc322080e693ac82154be7f88559b393d39f0892080.png?v=d97162971a0d7cdf",
+          "label": "効果調整",
+          "file": "2_艶月呪文 ルミライト.png",
+          "digest": "d97162971a0d7cdf758f0dc322080e693ac82154be7f88559b393d39f0892080"
+        },
+        {
+          "name": "4_ベイズリー・ザ・イリギス",
+          "url": "update_history/0f78d450cc3c1f708aad03645053873e92d52dd25921d3c1b2aec4a4d4ded7f1.png?v=0f78d450cc3c1f70",
+          "label": "効果調整",
+          "file": "4_ベイズリー・ザ・イリギス.png",
+          "digest": "0f78d450cc3c1f708aad03645053873e92d52dd25921d3c1b2aec4a4d4ded7f1"
+        },
+        {
+          "name": "2_深緑影跡 ヴァリリアン",
+          "url": "update_history/4714009750a2f66b473fb888bbaa75b3f4704f17a51fc90923ce8fb9051f62d1.png?v=4714009750a2f66b",
+          "label": "効果調整",
+          "file": "2_深緑影跡 ヴァリリアン.png",
+          "digest": "4714009750a2f66b473fb888bbaa75b3f4704f17a51fc90923ce8fb9051f62d1"
+        },
+        {
+          "name": "4_大隊長 カクタス",
+          "url": "update_history/c8137c76deaf4787b5ad1fe0c92f05f305dd6ac07bc239c560ce0da2be4e3efc.png?v=c8137c76deaf4787",
+          "label": "効果調整",
+          "file": "4_大隊長 カクタス.png",
+          "digest": "c8137c76deaf4787b5ad1fe0c92f05f305dd6ac07bc239c560ce0da2be4e3efc"
+        }
+      ]
+    },
     {
       "date": "2026/12/14 22:08",
       "news": "一部のカードの効果を調整しました。",
